@@ -1,0 +1,2 @@
+# Sanad Pre-Ship Doctor runs strictly on Python 3.9+ standard library modules.
+# No third-party packages or API keys are required.

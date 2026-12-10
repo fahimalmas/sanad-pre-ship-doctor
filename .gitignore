@@ -1,0 +1,31 @@
+# Python / caches
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local secrets & private keys
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Generated audit previews
+_preship_preview/
+_demo_audit.html
+pre_ship_report.html
+scorecard.svg
+
+# OS / IDE files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
